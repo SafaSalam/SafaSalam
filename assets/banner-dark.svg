@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Safa Salam</title>
+  <desc id="d">Software engineer trained in human-computer interaction. Interfaces for real people, systems that hold up underneath.</desc>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="#0A0A0A" stroke="#262626"/>
+  <!-- faint baseline grid -->
+  <g stroke="#1C1C1C" stroke-width="1">
+    <line x1="64" y1="56" x2="1136" y2="56"/>
+    <line x1="64" y1="264" x2="1136" y2="264"/>
+  </g>
+  <text x="64" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#8F8F8F">SAFA SALAM — README.MD</text>
+  <text x="1136" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="end">CS · LUMS ’25</text>
+
+  <text x="62" y="146" class="sans" font-size="64" font-weight="600" letter-spacing="-2" fill="#EDEDED">Safa Salam</text>
+
+  <!-- redline: a designer's dimension mark under the name -->
+  <g stroke="#F5A524" stroke-width="1.5" fill="none">
+    <line x1="64" y1="170" x2="64" y2="184"/>
+    <line x1="64" y1="177" x2="386" y2="177"/>
+    <line x1="386" y1="170" x2="386" y2="184"/>
+  </g>
+  <text x="398" y="181" class="mono" font-size="12" fill="#F5A524">user ⇄ system</text>
+
+  <text x="64" y="222" class="sans" font-size="24" fill="#EDEDED" letter-spacing="-0.3">Interfaces for real people. Systems that hold up underneath.</text>
+
+  <text x="64" y="294" class="mono" font-size="13" letter-spacing="0.5" fill="#8F8F8F">HCI   /   Frontend &amp; product engineering   /   Full-stack on Firebase &amp; Supabase   /   Teaching</text>
+</svg>
