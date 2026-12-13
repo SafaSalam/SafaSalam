@@ -74,6 +74,19 @@ What's technically interesting, on the current architecture branch:
 
 `Next.js 15` `React 19` `TypeScript` `Tailwind CSS 4` `Framer Motion` `Supabase` `Postgres` `Capacitor`
 
+### [Tab Hoarder](https://www.safasalam.com/#/projects/tabhoarder): a Chrome extension with opinions about your tabs
+**Problem:** tab managers add one more list to manage, and people forget to open them.
+**Built:** a Manifest V3 extension that finds duplicate tabs, sorts tabs into real Chrome tab groups, and saves tabs to a "cemetery" for later. An optional goblin pops up on the page you're reading to roast your tab habits, with buttons that clean up right there.
+
+- **Careful duplicate detection:** URLs are normalised (tracking parameters, `www`, ports, trailing slashes, scroll anchors), but app routes like `#/inbox` stay distinct. It suggests which copy to keep and never closes anything on its own.
+- **An on-page widget that can't break pages:** injected on demand into a Shadow DOM, with cooldowns, a message queue, snoozing and two-tap confirms, so the personality stays fun instead of annoying.
+- **Built for MV3's sleeping service worker:** one worker owns all stats writes, and the goblin's state lives in session storage, so it survives restarts.
+- **Private by design:** no server, no analytics, no history access. Site access is optional and off until the user turns the goblin on.
+- **Tested in a real browser:** unit tests plus Playwright suites that load the built extension into Chromium, which caught three Chrome event-timing bugs.
+
+`TypeScript` `React 19` `Vite` `Tailwind CSS 4` `Chrome Extensions (MV3)` `Shadow DOM` `Vitest` `Playwright`
+<sub>[Case study](https://www.safasalam.com/#/projects/tabhoarder) · [Privacy policy](https://www.safasalam.com/tab-hoarder/privacy.html)</sub>
+
 ### Also built
 
 | Project | What it is | Stack |
