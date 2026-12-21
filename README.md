@@ -24,8 +24,8 @@ I trained in **Human–Computer Interaction** at **LUMS**, then joined it as a T
 
 ## About
 
-- **CS graduate from LUMS** (BSc Hons., with Distinction), focused on HCI, frontend engineering and software engineering.
-- **Junior Software Engineer at SPF**, after teaching at LUMS: Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering, and TA for HCI, Data Structures, Discrete Mathematics and Computer Systems.
+- **CS graduate** (BSc Hons., with Distinction), focused on HCI, frontend engineering and software engineering.
+- **Software Engineer**, after teaching: Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering, and TA for HCI, Data Structures, Discrete Mathematics and Computer Systems.
 - **Builds end to end:** research and Figma prototypes, React/Next.js interfaces, then the backend: Firestore security rules, Cloud Functions, Postgres with row-level security, CI.
 
 The way I work, in three habits:
@@ -142,16 +142,6 @@ What's technically interesting, on the current architecture branch:
 
 <sub>Live cards from github-readme-stats. Much of my recent work is in private repositories, so public numbers understate it.</sub>
 
-<br>
-
-## Experience & education
-
-| | |
-| --- | --- |
-| **Junior Software Engineer**, SPF | Software engineering |
-| **Teaching Fellow**, LUMS | Computational Problem Solving · Human–Computer Interaction · Software Engineering |
-| **Teaching Assistant**, LUMS | Human–Computer Interaction · Data Structures · Discrete Mathematics · Computer Systems |
-| **BSc (Hons.) Computer Science**, LUMS | Graduated with Distinction, 2025 |
 
 <br>
 
