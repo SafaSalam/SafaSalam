@@ -7,6 +7,8 @@
 </picture>
 
 <p align="center">
+  <a href="https://www.instagram.com/philsafa/">Instagram</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/safa-salam-48a069244/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:safa16salam@gmail.com">Email</a>
@@ -94,7 +96,6 @@ What's technically interesting, on the current architecture branch:
 | [**RetroMedReminder**](https://github.com/SafaSalam/RetroMedReminder) | Pixel-art desktop app for medication schedules, with sound alerts and native notifications | Electron · JavaScript |
 | [**LivestockLog**](https://github.com/SafaSalam/LivestockLog) | Farm management: animal records, costs, growth and profit | Python |
 | **Mind Sync** | UX design for a teen mental-health app, built around accessibility, emotional sensitivity and usability testing | Figma |
-| [**safasalam.com**](https://www.safasalam.com) | Personal portfolio, deployed on Vercel | React · CSS |
 
 <br>
 
@@ -153,6 +154,6 @@ I also like the craft side of software: the illustrations in Waddle are hand-dra
 
 ## Contact
 
-Happy to talk about frontend and product engineering, HCI, and software for industries that software usually overlooks.
+I build cool stuff on Instagram at **[@philsafa](https://www.instagram.com/philsafa/)**. Come watch, or tell me what to make next.
 
-**[safasalam.com](https://www.safasalam.com)** · **[LinkedIn](https://www.linkedin.com/in/safa-salam-48a069244/)** · **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
+For work, I'm happy to talk about frontend, backend and full-stack roles, and software for industries that software usually overlooks: **[LinkedIn](https://www.linkedin.com/in/safa-salam-48a069244/)** · **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
