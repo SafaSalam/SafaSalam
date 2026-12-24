@@ -201,7 +201,7 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
 
 Away from the keyboard I read, write and teach, and the three feed each other. Reading is where ideas come in, writing is where I find out whether I understand them, and teaching is where I learn whether anyone else does. I apply the same test to interfaces: if it needs explaining, it isn't done.
 
-I also like the craft side of software: the illustrations in Waddle are hand-drawn SVG, and RetroMedReminder wraps a serious job in a playful, pixel-art interface.
+I also make small, strange, fun things with code and share them on Instagram at [@philsafa](https://www.instagram.com/philsafa/).
 
 <br>
 
