@@ -119,23 +119,31 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
 
 `Next.js 15` `React 19` `TypeScript` `Tailwind CSS 4` `Framer Motion` `Supabase` `Postgres` `Capacitor`
 
-### [Tab Hoarder](https://www.safasalam.com/#/projects/tabhoarder): a Chrome extension with opinions about your tabs
-**Problem:** tab managers add one more list to manage, and people forget to open them.
-**Built:** a Manifest V3 extension that finds duplicate tabs, sorts tabs into real Chrome tab groups, and saves tabs to a "cemetery" for later. An optional goblin pops up on the page you're reading to roast your tab habits, with buttons that clean up right there.
+### [POOF!](https://github.com/SafaSalam/poof): vanish from your video call in a puff of smoke
+**Built:** a desktop app that turns your webcam into a virtual camera for Zoom, Meet and Teams, with smoke, teleport, dust and portal effects that wrap around you.
 
-- **Careful duplicate detection:** URLs are normalised (tracking parameters, `www`, ports, trailing slashes, scroll anchors), but app routes like `#/inbox` stay distinct. It suggests which copy to keep and never closes anything on its own.
-- **An on-page widget that can't break pages:** injected on demand into a Shadow DOM, with cooldowns, a message queue, snoozing and two-tap confirms, so the personality stays fun instead of annoying.
-- **Built for MV3's sleeping service worker:** one worker owns all stats writes, and the goblin's state lives in session storage, so it survives restarts.
-- **Private by design:** no server, no analytics, no history access. Site access is optional and off until the user turns the goblin on.
-- **Tested in a real browser:** unit tests plus Playwright suites that load the built extension into Chromium, which caught three Chrome event-timing bugs.
+- **Live person segmentation** with MediaPipe, smoothed over time and refined around hair and hands.
+- **Really disappears you:** it learns the room behind you, so the background stays when you go.
+- **Dependable in a meeting:** a state machine stops effects clashing, and the camera keeps streaming while you're invisible.
 
-`TypeScript` `React 19` `Vite` `Tailwind CSS 4` `Chrome Extensions (MV3)` `Shadow DOM` `Vitest` `Playwright`
-<sub>[Case study](https://www.safasalam.com/#/projects/tabhoarder) · [Privacy policy](https://www.safasalam.com/tab-hoarder/privacy.html)</sub>
+`Python` `OpenCV` `MediaPipe` `PySide6` `NumPy`
+
+### Tab Hoarder: a Chrome extension with opinions about your tabs
+**Built:** a Manifest V3 extension that finds duplicate tabs, sorts tabs into groups and saves them for later. An optional goblin roasts your tab habits on the page you're reading.
+
+- **Can't break pages:** the goblin lives in a Shadow DOM, and only appears if you turn it on.
+- **Private by design:** no server, no analytics, no history access.
+- **Tested in a real browser:** unit tests plus Playwright suites that load the built extension into Chromium.
+
+`TypeScript` `React 19` `Vite` `Chrome Extensions (MV3)` `Vitest` `Playwright`
+<sub>Private repository.</sub>
 
 ### Also built
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**Berry Dash**](https://github.com/SafaSalam/berry-dash) | Pixel-art endless runner with skins, stickers, a leaderboard and races against friends | JavaScript · Canvas |
+| [**Wiggle**](https://github.com/SafaSalam/wiggle) | A snake game about a radish growing a garden on its back, tested by a bot that plays whole games | JavaScript · SVG |
 | **DastarKhwaan** | Multi-vendor food delivery platform with order management, deployed on AWS | React · AWS · Terraform |
 | **Darzi** | Marketplace connecting customers with local tailors, with live updates and messaging | React · Redux · WebSockets |
 | [**RetroMedReminder**](https://github.com/SafaSalam/RetroMedReminder) | Pixel-art desktop app for medication schedules, with sound alerts and native notifications | Electron · JavaScript |
