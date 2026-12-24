@@ -1,9 +1,9 @@
 <!-- Profile README for github.com/SafaSalam — source of truth for assets lives in ./assets -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Safa — Interfaces for real people. Systems that hold up underneath." src="./assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-green-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-green-light.svg">
+  <img alt="Safa — Interfaces for real people. Systems that hold up underneath." src="./assets/header-green-light.svg" width="100%">
 </picture>
 
 <p align="center">
