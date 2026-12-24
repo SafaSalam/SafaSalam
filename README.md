@@ -61,6 +61,17 @@ sharing     what I make, on Instagram: @philsafa
 `React` `Vite` `TypeScript` `Firebase Auth` `Firestore` `Vercel Functions` `GitHub Actions`
 <sub>Private repository: walkthrough available on request.</sub>
 
+### [Curio](https://github.com/SafaSalam/curio): two short lessons a day, on topics you didn't choose
+**Problem:** feeds narrow to what you already like.
+**Built:** a calm reading app for web, desktop and mobile from one TypeScript monorepo, with 54 sourced lessons, no feed and no streaks.
+
+- **Frontend:** a Next.js reader, a Tauri tray app that pops up when a lesson is due, and an Expo app. All three share design tokens with an automated contrast test.
+- **Backend:** Postgres with row-level security, a database function that assigns each day's readings, and an Edge Function for account deletion.
+- **Offline-first:** works without an account and syncs through Supabase when you sign in. Scheduling handles time zones and daylight saving.
+- **CI** runs the migrations, access rules and database functions against a real Postgres.
+
+`Next.js 16` `TypeScript` `Tauri` `Rust` `Expo / React Native` `Supabase` `Postgres` `SQLite` `Turborepo`
+
 ### [Waddle](https://github.com/SafaSalam/bloom): a gentle habit and personal growth app
 **Problem:** most habit trackers punish missed days, and that's exactly when people quit.
 **Built:** habits with "tiny" minimum versions, three daily priorities, goals with milestones, an evening check-in, and a consistency garden that **only ever grows**: progress is stored as a high-water mark, so a missed day never shrinks it.
