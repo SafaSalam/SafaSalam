@@ -84,24 +84,24 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
       <a href="https://safasalam.github.io/black-hole/">Try it</a> · <a href="https://github.com/SafaSalam/black-hole">Code</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/cat-3d/"><img src="https://raw.githubusercontent.com/SafaSalam/cat-3d/main/images/preview.jpg" alt="A cat as a flat photo, as triangles, as a grey shape, and finished in 3D" width="100%"></a><br>
+      <b>This cat is one flat photo</b><br>
+      A 3D engine in plain JavaScript turns one photo into a cat that watches you.<br>
+      <a href="https://safasalam.github.io/cat-3d/">Try it</a> · <a href="https://github.com/SafaSalam/cat-3d">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://safasalam.github.io/eau-de-chat/"><img src="https://raw.githubusercontent.com/SafaSalam/eau-de-chat/main/images/preview.jpg" alt="A glass perfume bottle with gold perfume and a photo of a cat inside" width="100%"></a><br>
       <b>Eau de chat</b><br>
       A glass perfume bottle that bends, reflects and splits light.<br>
       <a href="https://safasalam.github.io/eau-de-chat/">Try it</a> · <a href="https://github.com/SafaSalam/eau-de-chat">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://safasalam.github.io/tiny-graphics-engine/"><img src="https://raw.githubusercontent.com/SafaSalam/tiny-graphics-engine/main/docs/threads.gif" alt="A cat's face appearing out of red, green and blue straight lines" width="100%"></a><br>
       <b>Tiny graphics engine</b><br>
       Rebuilds your photo from about 10,000 straight lines.<br>
       <a href="https://safasalam.github.io/tiny-graphics-engine/">Try it</a> · <a href="https://github.com/SafaSalam/tiny-graphics-engine">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://safasalam.github.io/cat-3d/"><img src="https://raw.githubusercontent.com/SafaSalam/cat-3d/main/images/preview.jpg" alt="A cat as a flat photo, as triangles, as a grey shape, and finished in 3D" width="100%"></a><br>
-      <b>This cat is one flat photo</b><br>
-      A 3D engine in plain JavaScript turns one photo into a cat that watches you.<br>
-      <a href="https://safasalam.github.io/cat-3d/">Try it</a> · <a href="https://github.com/SafaSalam/cat-3d">Code</a>
     </td>
   </tr>
 </table>
