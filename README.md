@@ -106,6 +106,28 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
 
 `JavaScript` `WebGL 2` `GLSL` `Canvas`
 
+### Games
+Two browser games in plain JavaScript, with no game engine and nothing to install. The rules are kept separate from the drawing, so they can be tested on their own.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SafaSalam/wiggle"><img src="./assets/wiggle.jpg" alt="Pip, a pink radish with flowers on its back, winding through a garden at sunset past hedges and a gnome" width="100%"></a><br>
+      <b>Wiggle</b><br>
+      Snake, but you are a radish growing a garden on your back. Dodge the lawnmower, the bees and a gnome that moves when your back is turned. A bot plays whole games to test it.<br>
+      <a href="https://github.com/SafaSalam/wiggle">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SafaSalam/berry-dash"><img src="./assets/berry-dash.jpg" alt="Berry, a pink pixel-art dino, jumping over cacti towards coins and a purple jelly" width="100%"></a><br>
+      <b>Berry Dash</b><br>
+      A pixel-art endless runner with levels, power-ups, stickers and skins, plus a shared leaderboard and live races against friends.<br>
+      <a href="https://github.com/SafaSalam/berry-dash">Code</a>
+    </td>
+  </tr>
+</table>
+
+`JavaScript` `Canvas` `SVG` `Pixel art`
+
 ### [Waddle](https://github.com/SafaSalam/bloom): a gentle habit and personal growth app
 **Problem:** most habit trackers punish missed days, and that's exactly when people quit.
 **Built:** habits with "tiny" minimum versions, three daily priorities, goals with milestones, an evening check-in, and a consistency garden that **only ever grows**: progress is stored as a high-water mark, so a missed day never shrinks it.
@@ -140,8 +162,6 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Berry Dash**](https://github.com/SafaSalam/berry-dash) | Pixel-art endless runner with skins, stickers, a leaderboard and races against friends | JavaScript · Canvas |
-| [**Wiggle**](https://github.com/SafaSalam/wiggle) | A snake game about a radish growing a garden on its back, tested by a bot that plays whole games | JavaScript · SVG |
 | **DastarKhwaan** | Multi-vendor food delivery platform with order management, deployed on AWS | React · AWS · Terraform |
 | **Darzi** | Marketplace connecting customers with local tailors, with live updates and messaging | React · Redux · WebSockets |
 | [**RetroMedReminder**](https://github.com/SafaSalam/RetroMedReminder) | Pixel-art desktop app for medication schedules, with sound alerts and native notifications | Electron · JavaScript |
