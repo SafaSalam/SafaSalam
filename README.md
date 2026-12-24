@@ -39,10 +39,10 @@ The way I work, in three habits:
 ## Now
 
 ```text
-building    FuelFlow → multi-tenant SaaS: organisations, stations, five staff roles,
-            server-side writes, and an Expo app for frontline staff
-shipping    Waddle, a habit companion, as an Android app via Capacitor + GitHub Actions
-learning    React Native / Expo · Firestore rules testing · Postgres RLS design
+building    FuelFlow: petrol station software, from Urdu-first staff screens
+            to the server code that handles the money
+learning    computer graphics from scratch, one small project at a time
+sharing     what I make, on Instagram: @philsafa
 ```
 
 <br>
