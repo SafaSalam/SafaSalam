@@ -50,17 +50,15 @@ sharing     what I make, on Instagram: @philsafa
 ## Selected work
 
 ### FuelFlow: operations software for petrol stations
-**Problem:** one station means fuel sales, tank levels, shift handovers, credit customers, suppliers and payroll, all of which have to reconcile to the rupee at the end of every day.
-**Built:** a mobile-first ERP covering daily sales and cash reconciliation, tank and nozzle tracking, shift handover, credit accounts, payroll, maintenance, reports and an audit log, with CSV export everywhere.
+**Problem:** a station owner needs to know, every day, how much fuel was sold, how much cash should be in the drawer, who owes money and how much stock is left.
+**Built:** an owner dashboard, plus simple Urdu-first screens for pump staff on a shared station phone or their own.
 
-What's technically interesting, on the current architecture branch:
+- **Frontend:** staff tap their name, enter a PIN and type meter readings on a big keypad. Credit sales and pump tests queue offline and send later. It installs as a PWA.
+- **Backend:** shifts, rates, deliveries, credit and PINs go through typed server functions, never straight from the browser. Money is stored in whole paisa.
+- **Access control:** every record belongs to an organisation and a station, with five staff roles enforced in Firestore rules.
+- **Tested where it matters:** CI runs the security rules and server functions against Firebase emulators.
 
-- **Multi-tenant model:** organisation → stations → members, each with a role (`owner · manager · accountant · cashier · attendant`) and per-station access.
-- **Trusted writes:** money-moving actions (shift close, nozzle readings, deliveries, cash movements, daily sales) go through typed Cloud Functions rather than client writes. Direct deletion of cash movements is blocked.
-- **Atomic onboarding within free-tier limits:** first-workspace creation is a single Firestore batch, checked by security rules that inspect the post-write state with `getAfter`. It works on the Spark plan, and the rules have their own test suite.
-- **Two clients, one contract:** React + Vite web app for management, Expo app for daily station operations.
-
-`React` `Vite` `Firebase Auth` `Firestore` `Cloud Functions (TypeScript)` `Expo / React Native` `GitHub Actions`
+`React` `Vite` `TypeScript` `Firebase Auth` `Firestore` `Vercel Functions` `GitHub Actions`
 <sub>Private repository: walkthrough available on request.</sub>
 
 ### [Waddle](https://github.com/SafaSalam/bloom): a gentle habit and personal growth app
