@@ -9,8 +9,6 @@
 <p align="center">
   <a href="https://www.instagram.com/philsafa/">Instagram</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/safa-salam-48a069244/">LinkedIn</a>
-  &nbsp;·&nbsp;
   <a href="mailto:safa16salam@gmail.com">Email</a>
 </p>
 
@@ -209,4 +207,4 @@ I also make small, strange, fun things with code and share them on Instagram at 
 
 I build cool stuff on Instagram at **[@philsafa](https://www.instagram.com/philsafa/)**. Come watch, or tell me what to make next.
 
-For work, I'm happy to talk about frontend, backend and full-stack roles, and software for industries that software usually overlooks: **[LinkedIn](https://www.linkedin.com/in/safa-salam-48a069244/)** · **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
+For work, I'm happy to talk about frontend, backend and full-stack roles, and software for industries that software usually overlooks: **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
