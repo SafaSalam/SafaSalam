@@ -16,17 +16,17 @@
 
 <br>
 
-I build software for people who don't think about software: the attendant closing a shift at a petrol station, the farmer tracking a herd, someone trying to remember their evening medication, someone trying to keep a habit for a second week.
+I'm a **frontend and backend engineer**. I build the screen people touch and the system behind it: the data model, the access rules, and what happens when the signal drops halfway through.
 
-I trained in **Human–Computer Interaction**, then joined it as a Teaching Fellow. That shapes how I engineer: I start with the person and the moment they'll use the thing, then build the data model, the access rules and the failure cases that keep that moment simple.
+I trained in **human–computer interaction** and then taught it, so I start with the person and the moment they'll use the thing: an attendant closing a shift at a petrol station, or someone trying to keep a habit for a second week.
 
 <br>
 
 ## About
 
-- **CS graduate** (BSc Hons., with Distinction), focused on HCI, frontend engineering and software engineering.
-- **Software Engineer**, after teaching: Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering, and TA for HCI, Data Structures, Discrete Mathematics and Computer Systems.
-- **Builds end to end:** research and Figma prototypes, React/Next.js interfaces, then the backend: Firestore security rules, Cloud Functions, Postgres with row-level security, CI.
+- **Frontend:** React, Next.js and TypeScript interfaces, design systems, accessibility, animation, and WebGL when the idea needs it.
+- **Backend:** Postgres with row-level security, Firestore rules, server functions for anything that touches money, offline sync, and CI that tests all of it.
+- **Background:** CS graduate (BSc Hons., with Distinction) and software engineer. Previously a Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering.
 
 The way I work, in three habits:
 
