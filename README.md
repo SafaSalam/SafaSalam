@@ -165,7 +165,7 @@ I'm learning graphics by building it: no 3D libraries, everything runs live in y
   </tr>
   <tr>
     <td><b>Platforms & infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=electron,aws,terraform,githubactions,vercel,git&perline=8" height="40" alt="Electron, AWS, Terraform, GitHub Actions, Vercel, Git"></td>
+    <td><img src="https://skillicons.dev/icons?i=electron,tauri,aws,terraform,githubactions,vercel,git&perline=8" height="40" alt="Electron, Tauri, AWS, Terraform, GitHub Actions, Vercel, Git"></td>
   </tr>
   <tr>
     <td><b>Design</b></td>
