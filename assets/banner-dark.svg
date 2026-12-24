@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
   <title id="t">Safa Salam</title>
-  <desc id="d">Software engineer trained in human-computer interaction. Interfaces for real people, systems that hold up underneath.</desc>
+  <desc id="d">Frontend and backend engineer trained in human-computer interaction. Interfaces for real people, systems that hold up underneath.</desc>
   <style>
     .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
     .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
@@ -12,7 +12,7 @@
     <line x1="64" y1="264" x2="1136" y2="264"/>
   </g>
   <text x="64" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#8F8F8F">SAFA SALAM — README.MD</text>
-  <text x="1136" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="end">CS · LUMS ’25</text>
+  <text x="1136" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="end">FRONTEND + BACKEND</text>
 
   <text x="62" y="146" class="sans" font-size="64" font-weight="600" letter-spacing="-2" fill="#EDEDED">Safa Salam</text>
 
@@ -26,5 +26,5 @@
 
   <text x="64" y="222" class="sans" font-size="24" fill="#EDEDED" letter-spacing="-0.3">Interfaces for real people. Systems that hold up underneath.</text>
 
-  <text x="64" y="294" class="mono" font-size="13" letter-spacing="0.5" fill="#8F8F8F">HCI   /   Frontend &amp; product engineering   /   Full-stack on Firebase &amp; Supabase   /   Teaching</text>
+  <text x="64" y="294" class="mono" font-size="13" letter-spacing="0.5" fill="#8F8F8F">Frontend   /   Backend   /   Human–computer interaction   /   Creative coding</text>
 </svg>

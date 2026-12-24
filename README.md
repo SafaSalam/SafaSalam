@@ -7,6 +7,8 @@
 </picture>
 
 <p align="center">
+  <a href="https://www.instagram.com/philsafa/">Instagram</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/safa-salam-48a069244/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:safa16salam@gmail.com">Email</a>
@@ -14,17 +16,17 @@
 
 <br>
 
-I build software for people who don't think about software: the attendant closing a shift at a petrol station, the farmer tracking a herd, someone trying to remember their evening medication, someone trying to keep a habit for a second week.
+I'm a **frontend and backend engineer**. I build the screen people touch and the system behind it: the data model, the access rules, and what happens when the signal drops halfway through.
 
-I trained in **Human–Computer Interaction**, then joined it as a Teaching Fellow. That shapes how I engineer: I start with the person and the moment they'll use the thing, then build the data model, the access rules and the failure cases that keep that moment simple.
+I trained in **human–computer interaction** and then taught it, so I start with the person and the moment they'll use the thing: an attendant closing a shift at a petrol station, or someone trying to keep a habit for a second week.
 
 <br>
 
 ## About
 
-- **CS graduate** (BSc Hons., with Distinction), focused on HCI, frontend engineering and software engineering.
-- **Software Engineer**, after teaching: Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering, and TA for HCI, Data Structures, Discrete Mathematics and Computer Systems.
-- **Builds end to end:** research and Figma prototypes, React/Next.js interfaces, then the backend: Firestore security rules, Cloud Functions, Postgres with row-level security, CI.
+- **Frontend:** React, Next.js and TypeScript interfaces, design systems, accessibility, animation, and WebGL when the idea needs it.
+- **Backend:** Postgres with row-level security, Firestore rules, server functions for anything that touches money, offline sync, and CI that tests all of it.
+- **Background:** CS graduate (BSc Hons., with Distinction) and software engineer. Previously a Teaching Fellow for Computational Problem Solving, Human–Computer Interaction and Software Engineering.
 
 The way I work, in three habits:
 
@@ -37,10 +39,10 @@ The way I work, in three habits:
 ## Now
 
 ```text
-building    FuelFlow → multi-tenant SaaS: organisations, stations, five staff roles,
-            server-side writes, and an Expo app for frontline staff
-shipping    Waddle, a habit companion, as an Android app via Capacitor + GitHub Actions
-learning    React Native / Expo · Firestore rules testing · Postgres RLS design
+building    FuelFlow: petrol station software, from Urdu-first staff screens
+            to the server code that handles the money
+learning    computer graphics from scratch, one small project at a time
+sharing     what I make, on Instagram: @philsafa
 ```
 
 <br>
@@ -48,18 +50,63 @@ learning    React Native / Expo · Firestore rules testing · Postgres RLS desig
 ## Selected work
 
 ### FuelFlow: operations software for petrol stations
-**Problem:** one station means fuel sales, tank levels, shift handovers, credit customers, suppliers and payroll, all of which have to reconcile to the rupee at the end of every day.
-**Built:** a mobile-first ERP covering daily sales and cash reconciliation, tank and nozzle tracking, shift handover, credit accounts, payroll, maintenance, reports and an audit log, with CSV export everywhere.
+**Problem:** a station owner needs to know, every day, how much fuel was sold, how much cash should be in the drawer, who owes money and how much stock is left.
+**Built:** an owner dashboard, plus simple Urdu-first screens for pump staff on a shared station phone or their own.
 
-What's technically interesting, on the current architecture branch:
+- **Frontend:** staff tap their name, enter a PIN and type meter readings on a big keypad. Credit sales and pump tests queue offline and send later. It installs as a PWA.
+- **Backend:** shifts, rates, deliveries, credit and PINs go through typed server functions, never straight from the browser. Money is stored in whole paisa.
+- **Access control:** every record belongs to an organisation and a station, with five staff roles enforced in Firestore rules.
+- **Tested where it matters:** CI runs the security rules and server functions against Firebase emulators.
 
-- **Multi-tenant model:** organisation → stations → members, each with a role (`owner · manager · accountant · cashier · attendant`) and per-station access.
-- **Trusted writes:** money-moving actions (shift close, nozzle readings, deliveries, cash movements, daily sales) go through typed Cloud Functions rather than client writes. Direct deletion of cash movements is blocked.
-- **Atomic onboarding within free-tier limits:** first-workspace creation is a single Firestore batch, checked by security rules that inspect the post-write state with `getAfter`. It works on the Spark plan, and the rules have their own test suite.
-- **Two clients, one contract:** React + Vite web app for management, Expo app for daily station operations.
-
-`React` `Vite` `Firebase Auth` `Firestore` `Cloud Functions (TypeScript)` `Expo / React Native` `GitHub Actions`
+`React` `Vite` `TypeScript` `Firebase Auth` `Firestore` `Vercel Functions` `GitHub Actions`
 <sub>Private repository: walkthrough available on request.</sub>
+
+### [Curio](https://github.com/SafaSalam/curio): two short lessons a day, on topics you didn't choose
+**Problem:** feeds narrow to what you already like.
+**Built:** a calm reading app for web, desktop and mobile from one TypeScript monorepo, with 54 sourced lessons, no feed and no streaks.
+
+- **Frontend:** a Next.js reader, a Tauri tray app that pops up when a lesson is due, and an Expo app. All three share design tokens with an automated contrast test.
+- **Backend:** Postgres with row-level security, a database function that assigns each day's readings, and an Edge Function for account deletion.
+- **Offline-first:** works without an account and syncs through Supabase when you sign in. Scheduling handles time zones and daylight saving.
+- **CI** runs the migrations, access rules and database functions against a real Postgres.
+
+`Next.js 16` `TypeScript` `Tauri` `Rust` `Expo / React Native` `Supabase` `Postgres` `SQLite` `Turborepo`
+
+### Computer graphics from scratch
+I'm learning graphics by building it: no 3D libraries, everything runs live in your browser, and each project says what's real and what's faked.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/black-hole/"><img src="https://raw.githubusercontent.com/SafaSalam/black-hole/main/images/preview.jpg" alt="A cat's face bent into a ring around a glowing black hole" width="100%"></a><br>
+      <b>A cat behind a black hole</b><br>
+      Traces light around a black hole for every pixel. Use your own photo.<br>
+      <a href="https://safasalam.github.io/black-hole/">Try it</a> · <a href="https://github.com/SafaSalam/black-hole">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/cat-3d/"><img src="https://raw.githubusercontent.com/SafaSalam/cat-3d/main/images/preview.jpg" alt="A cat as a flat photo, as triangles, as a grey shape, and finished in 3D" width="100%"></a><br>
+      <b>This cat is one flat photo</b><br>
+      A 3D engine in plain JavaScript turns one photo into a cat that watches you.<br>
+      <a href="https://safasalam.github.io/cat-3d/">Try it</a> · <a href="https://github.com/SafaSalam/cat-3d">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/eau-de-chat/"><img src="https://raw.githubusercontent.com/SafaSalam/eau-de-chat/main/images/preview.jpg" alt="A glass perfume bottle with gold perfume and a photo of a cat inside" width="100%"></a><br>
+      <b>Eau de chat</b><br>
+      A glass perfume bottle that bends, reflects and splits light.<br>
+      <a href="https://safasalam.github.io/eau-de-chat/">Try it</a> · <a href="https://github.com/SafaSalam/eau-de-chat">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/tiny-graphics-engine/"><img src="https://raw.githubusercontent.com/SafaSalam/tiny-graphics-engine/main/docs/threads.gif" alt="A cat's face appearing out of red, green and blue straight lines" width="100%"></a><br>
+      <b>Tiny graphics engine</b><br>
+      Rebuilds your photo from about 10,000 straight lines.<br>
+      <a href="https://safasalam.github.io/tiny-graphics-engine/">Try it</a> · <a href="https://github.com/SafaSalam/tiny-graphics-engine">Code</a>
+    </td>
+  </tr>
+</table>
+
+`JavaScript` `WebGL 2` `GLSL` `Canvas`
 
 ### [Waddle](https://github.com/SafaSalam/bloom): a gentle habit and personal growth app
 **Problem:** most habit trackers punish missed days, and that's exactly when people quit.
@@ -72,29 +119,36 @@ What's technically interesting, on the current architecture branch:
 
 `Next.js 15` `React 19` `TypeScript` `Tailwind CSS 4` `Framer Motion` `Supabase` `Postgres` `Capacitor`
 
-### [Tab Hoarder](https://www.safasalam.com/#/projects/tabhoarder): a Chrome extension with opinions about your tabs
-**Problem:** tab managers add one more list to manage, and people forget to open them.
-**Built:** a Manifest V3 extension that finds duplicate tabs, sorts tabs into real Chrome tab groups, and saves tabs to a "cemetery" for later. An optional goblin pops up on the page you're reading to roast your tab habits, with buttons that clean up right there.
+### [POOF!](https://github.com/SafaSalam/poof): vanish from your video call in a puff of smoke
+**Built:** a desktop app that turns your webcam into a virtual camera for Zoom, Meet and Teams, with smoke, teleport, dust and portal effects that wrap around you.
 
-- **Careful duplicate detection:** URLs are normalised (tracking parameters, `www`, ports, trailing slashes, scroll anchors), but app routes like `#/inbox` stay distinct. It suggests which copy to keep and never closes anything on its own.
-- **An on-page widget that can't break pages:** injected on demand into a Shadow DOM, with cooldowns, a message queue, snoozing and two-tap confirms, so the personality stays fun instead of annoying.
-- **Built for MV3's sleeping service worker:** one worker owns all stats writes, and the goblin's state lives in session storage, so it survives restarts.
-- **Private by design:** no server, no analytics, no history access. Site access is optional and off until the user turns the goblin on.
-- **Tested in a real browser:** unit tests plus Playwright suites that load the built extension into Chromium, which caught three Chrome event-timing bugs.
+- **Live person segmentation** with MediaPipe, smoothed over time and refined around hair and hands.
+- **Really disappears you:** it learns the room behind you, so the background stays when you go.
+- **Dependable in a meeting:** a state machine stops effects clashing, and the camera keeps streaming while you're invisible.
 
-`TypeScript` `React 19` `Vite` `Tailwind CSS 4` `Chrome Extensions (MV3)` `Shadow DOM` `Vitest` `Playwright`
-<sub>[Case study](https://www.safasalam.com/#/projects/tabhoarder) · [Privacy policy](https://www.safasalam.com/tab-hoarder/privacy.html)</sub>
+`Python` `OpenCV` `MediaPipe` `PySide6` `NumPy`
+
+### Tab Hoarder: a Chrome extension with opinions about your tabs
+**Built:** a Manifest V3 extension that finds duplicate tabs, sorts tabs into groups and saves them for later. An optional goblin roasts your tab habits on the page you're reading.
+
+- **Can't break pages:** the goblin lives in a Shadow DOM, and only appears if you turn it on.
+- **Private by design:** no server, no analytics, no history access.
+- **Tested in a real browser:** unit tests plus Playwright suites that load the built extension into Chromium.
+
+`TypeScript` `React 19` `Vite` `Chrome Extensions (MV3)` `Vitest` `Playwright`
+<sub>Private repository.</sub>
 
 ### Also built
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**Berry Dash**](https://github.com/SafaSalam/berry-dash) | Pixel-art endless runner with skins, stickers, a leaderboard and races against friends | JavaScript · Canvas |
+| [**Wiggle**](https://github.com/SafaSalam/wiggle) | A snake game about a radish growing a garden on its back, tested by a bot that plays whole games | JavaScript · SVG |
 | **DastarKhwaan** | Multi-vendor food delivery platform with order management, deployed on AWS | React · AWS · Terraform |
 | **Darzi** | Marketplace connecting customers with local tailors, with live updates and messaging | React · Redux · WebSockets |
 | [**RetroMedReminder**](https://github.com/SafaSalam/RetroMedReminder) | Pixel-art desktop app for medication schedules, with sound alerts and native notifications | Electron · JavaScript |
 | [**LivestockLog**](https://github.com/SafaSalam/LivestockLog) | Farm management: animal records, costs, growth and profit | Python |
 | **Mind Sync** | UX design for a teen mental-health app, built around accessibility, emotional sensitivity and usability testing | Figma |
-| [**safasalam.com**](https://www.safasalam.com) | Personal portfolio, deployed on Vercel | React · CSS |
 
 <br>
 
@@ -111,7 +165,7 @@ What's technically interesting, on the current architecture branch:
   </tr>
   <tr>
     <td><b>Platforms & infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=electron,aws,terraform,githubactions,vercel,git&perline=8" height="40" alt="Electron, AWS, Terraform, GitHub Actions, Vercel, Git"></td>
+    <td><img src="https://skillicons.dev/icons?i=electron,tauri,aws,terraform,githubactions,vercel,git&perline=8" height="40" alt="Electron, Tauri, AWS, Terraform, GitHub Actions, Vercel, Git"></td>
   </tr>
   <tr>
     <td><b>Design</b></td>
@@ -147,12 +201,12 @@ What's technically interesting, on the current architecture branch:
 
 Away from the keyboard I read, write and teach, and the three feed each other. Reading is where ideas come in, writing is where I find out whether I understand them, and teaching is where I learn whether anyone else does. I apply the same test to interfaces: if it needs explaining, it isn't done.
 
-I also like the craft side of software: the illustrations in Waddle are hand-drawn SVG, and RetroMedReminder wraps a serious job in a playful, pixel-art interface.
+I also make small, strange, fun things with code and share them on Instagram at [@philsafa](https://www.instagram.com/philsafa/).
 
 <br>
 
 ## Contact
 
-Happy to talk about frontend and product engineering, HCI, and software for industries that software usually overlooks.
+I build cool stuff on Instagram at **[@philsafa](https://www.instagram.com/philsafa/)**. Come watch, or tell me what to make next.
 
-**[safasalam.com](https://www.safasalam.com)** · **[LinkedIn](https://www.linkedin.com/in/safa-salam-48a069244/)** · **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
+For work, I'm happy to talk about frontend, backend and full-stack roles, and software for industries that software usually overlooks: **[LinkedIn](https://www.linkedin.com/in/safa-salam-48a069244/)** · **[safa16salam@gmail.com](mailto:safa16salam@gmail.com)**
