@@ -7,8 +7,6 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.safasalam.com"><b>safasalam.com</b></a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/safa-salam-48a069244/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:safa16salam@gmail.com">Email</a>
@@ -18,7 +16,7 @@
 
 I build software for people who don't think about software: the attendant closing a shift at a petrol station, the farmer tracking a herd, someone trying to remember their evening medication, someone trying to keep a habit for a second week.
 
-I trained in **Human–Computer Interaction** at **LUMS**, then joined it as a Teaching Fellow. That shapes how I engineer: I start with the person and the moment they'll use the thing, then build the data model, the access rules and the failure cases that keep that moment simple.
+I trained in **Human–Computer Interaction**, then joined it as a Teaching Fellow. That shapes how I engineer: I start with the person and the moment they'll use the thing, then build the data model, the access rules and the failure cases that keep that moment simple.
 
 <br>
 
