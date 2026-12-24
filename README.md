@@ -72,6 +72,42 @@ sharing     what I make, on Instagram: @philsafa
 
 `Next.js 16` `TypeScript` `Tauri` `Rust` `Expo / React Native` `Supabase` `Postgres` `SQLite` `Turborepo`
 
+### Computer graphics from scratch
+I'm learning graphics by building it: no 3D libraries, everything runs live in your browser, and each project says what's real and what's faked.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/black-hole/"><img src="https://raw.githubusercontent.com/SafaSalam/black-hole/main/images/preview.jpg" alt="A cat's face bent into a ring around a glowing black hole" width="100%"></a><br>
+      <b>A cat behind a black hole</b><br>
+      Traces light around a black hole for every pixel. Use your own photo.<br>
+      <a href="https://safasalam.github.io/black-hole/">Try it</a> · <a href="https://github.com/SafaSalam/black-hole">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/eau-de-chat/"><img src="https://raw.githubusercontent.com/SafaSalam/eau-de-chat/main/images/preview.jpg" alt="A glass perfume bottle with gold perfume and a photo of a cat inside" width="100%"></a><br>
+      <b>Eau de chat</b><br>
+      A glass perfume bottle that bends, reflects and splits light.<br>
+      <a href="https://safasalam.github.io/eau-de-chat/">Try it</a> · <a href="https://github.com/SafaSalam/eau-de-chat">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/tiny-graphics-engine/"><img src="https://raw.githubusercontent.com/SafaSalam/tiny-graphics-engine/main/docs/threads.gif" alt="A cat's face appearing out of red, green and blue straight lines" width="100%"></a><br>
+      <b>Tiny graphics engine</b><br>
+      Rebuilds your photo from about 10,000 straight lines.<br>
+      <a href="https://safasalam.github.io/tiny-graphics-engine/">Try it</a> · <a href="https://github.com/SafaSalam/tiny-graphics-engine">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safasalam.github.io/cat-3d/"><img src="https://raw.githubusercontent.com/SafaSalam/cat-3d/main/images/preview.jpg" alt="A cat as a flat photo, as triangles, as a grey shape, and finished in 3D" width="100%"></a><br>
+      <b>This cat is one flat photo</b><br>
+      A 3D engine in plain JavaScript turns one photo into a cat that watches you.<br>
+      <a href="https://safasalam.github.io/cat-3d/">Try it</a> · <a href="https://github.com/SafaSalam/cat-3d">Code</a>
+    </td>
+  </tr>
+</table>
+
+`JavaScript` `WebGL 2` `GLSL` `Canvas`
+
 ### [Waddle](https://github.com/SafaSalam/bloom): a gentle habit and personal growth app
 **Problem:** most habit trackers punish missed days, and that's exactly when people quit.
 **Built:** habits with "tiny" minimum versions, three daily priorities, goals with milestones, an evening check-in, and a consistency garden that **only ever grows**: progress is stored as a high-water mark, so a missed day never shrinks it.
